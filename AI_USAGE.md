@@ -69,3 +69,7 @@
 - AI 協助我彙整 9 份 PDF 的清洗前後 chunk 數、解讀 `metrics.json`、依學號與 SEED 找出指定 chunk，並從真實的 `raw_*.md` / `cleaned_*.md` 比對中尋找清洗誤判。
 - 我回查了 `01_Data_Ingestion.ipynb` 的 `get_tar()`、實際 Markdown 行號及 JSON 內容，沒有只採用 AI 的推論。
 - 一句話：查證後，我發現 AI 對數值趨勢的解讀有資料支持，但 TAR 100% 只代表 chunk 以 `#` 開頭，不能證明標題層級或雙語配對正確。
+------
+## Week 12：切塊策略與向量索引
+ 
+本週我使用 AI 協助理解 `fixed_chunks`、`hit_at_k`、`topk_chars` 的寫法，以及檢查自己出的問題和答案片段。AI 也協助我整理四種策略的評估數字與反思；我再用筆記本的實際輸出核對排名和 hit@k，並執行檢查儲存格確認結果。
