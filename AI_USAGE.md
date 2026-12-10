@@ -73,3 +73,9 @@
 ## Week 12：切塊策略與向量索引
  
 本週我使用 AI 協助理解 `fixed_chunks`、`hit_at_k`、`topk_chars` 的寫法，以及檢查自己出的問題和答案片段。AI 也協助我整理四種策略的評估數字與反思；我再用筆記本的實際輸出核對排名和 hit@k，並執行檢查儲存格確認結果。
+
+---
+
+## Week 13：API key 設定與檢查
+
+本週使用 AI 協助取得並執行老師提供的 `13_api_check.ipynb`，依執行結果撰寫 notebook 反思，並檢查交付檔案。實際執行通過套件、金鑰讀取、Git 忽略及 Groq API 呼叫檢查，產生 `week13_api_check.json`。金鑰僅存於專案根目錄的 `.env`；提交前確認該檔受到 `.gitignore` 排除且未被 Git 追蹤。
